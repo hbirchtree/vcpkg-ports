@@ -10,7 +10,7 @@
     },
     "openal-soft": {
       "baseline": "1.25.1",
-      "port-version": 7
+      "port-version": 8
     },
     "sdl3": {
       "baseline": "3.4.14",

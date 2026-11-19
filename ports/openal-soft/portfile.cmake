@@ -8,6 +8,7 @@ vcpkg_from_github(
         pkgconfig-cxx.diff
         devendor-fmt.diff
         fix-fmt-header.patch
+        libcxx-unique-ptr-deref.patch
 )
 
 vcpkg_check_features(OUT_FEATURE_OPTIONS FEATURE_OPTIONS
