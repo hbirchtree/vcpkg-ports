@@ -19,6 +19,10 @@
     "ffmpeg-decoders": {
       "baseline": "8.1.2",
       "port-version": 1
+    },
+    "fmt": {
+      "baseline": "12.2.0",
+      "port-version": 2
     }
   }
 }
