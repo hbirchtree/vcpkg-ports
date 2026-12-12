@@ -16,6 +16,7 @@ vcpkg_from_github(
         add-udp-datachannel-connect.patch
         add-pinned-root-cert-auth.patch
         fix-ios-support.patch
+        fix-android-getifaddrs.patch
 )
 
 set(CRYPTO_BACKEND OpenSSL)

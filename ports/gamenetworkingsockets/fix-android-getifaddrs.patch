@@ -1,0 +1,24 @@
+diff -ru a/src/public/tier0/platform_sockets.h b/src/public/tier0/platform_sockets.h
+--- a/src/public/tier0/platform_sockets.h	2026-12-12 01:54:30.348814614 +0000
++++ b/src/public/tier0/platform_sockets.h	2026-12-12 01:54:30.374488978 +0000
+@@ -87,7 +87,7 @@
+ 	#include <poll.h>
+ 	#include <errno.h>
+ 
+-	#if !IsAndroid()
++	#if !IsAndroid() || __ANDROID_API__ >= 24
+ 		#include <ifaddrs.h>
+ 	#endif
+ 	#include <net/if.h>
+diff -ru a/src/steamnetworkingsockets/clientlib/steamnetworkingsockets_socketthread.cpp b/src/steamnetworkingsockets/clientlib/steamnetworkingsockets_socketthread.cpp
+--- a/src/steamnetworkingsockets/clientlib/steamnetworkingsockets_socketthread.cpp	2026-12-12 01:54:30.352186914 +0000
++++ b/src/steamnetworkingsockets/clientlib/steamnetworkingsockets_socketthread.cpp	2026-12-12 01:54:30.375002086 +0000
+@@ -4262,7 +4262,7 @@
+     free( pAddrInfo );
+ 	return true;
+ 
+-#elif IsPosix() && !IsPlaystation() && !IsAndroid() && !IsNintendoSwitch()
++#elif IsPosix() && !IsPlaystation() && !IsNintendoSwitch() && ( !IsAndroid() || __ANDROID_API__ >= 24 )
+ 
+ 	ifaddrs *pMyAddrInfo = NULL;
+ 	int r = getifaddrs( &pMyAddrInfo );
