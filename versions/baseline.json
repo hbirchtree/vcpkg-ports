@@ -23,6 +23,10 @@
     "fmt": {
       "baseline": "12.2.0",
       "port-version": 2
+    },
+    "libwma": {
+      "baseline": "2026-06-29",
+      "port-version": 8
     }
   }
 }
