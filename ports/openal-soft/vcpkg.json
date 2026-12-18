@@ -1,16 +1,12 @@
 {
   "name": "openal-soft",
   "version": "1.25.1",
-  "port-version": 8,
+  "port-version": 9,
   "description": "OpenAL Soft is an LGPL-licensed, cross-platform, software implementation of the OpenAL 3D audio API.",
   "homepage": "https://github.com/kcat/openal-soft",
   "license": "LGPL-2.0-or-later",
   "supports": "!xbox",
   "dependencies": [
-    {
-      "name": "alsa",
-      "platform": "linux"
-    },
     {
       "name": "cppwinrt",
       "platform": "uwp"
@@ -26,6 +22,13 @@
     }
   ],
   "features": {
+    "alsa": {
+      "description": "Enable ALSA backend",
+      "supports": "linux",
+      "dependencies": [
+        "alsa"
+      ]
+    },
     "pipewire": {
       "description": "Enable PipeWire backend",
       "dependencies": [
@@ -37,6 +40,20 @@
       "dependencies": [
         "pulseaudio"
       ]
+    },
+    "oboe": {
+      "description": "Enable Oboe backend (Android)",
+      "supports": "android",
+      "dependencies": [
+        "oboe"
+      ]
+    },
+    "opensl": {
+      "description": "Enable OpenSL ES backend (Android)",
+      "supports": "android"
+    },
+    "wave": {
+      "description": "Enable Wave Writer backend, for writing output to a file"
     }
   }
 }
