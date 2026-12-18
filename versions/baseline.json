@@ -27,6 +27,10 @@
     "libwma": {
       "baseline": "2026-06-29",
       "port-version": 8
+    },
+    "oboe": {
+      "baseline": "1.11.2",
+      "port-version": 1
     }
   }
 }
